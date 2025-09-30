@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">ColetaRSSI</string>
+
+    <string name="position_hint">Digite a Posição (ex: A1)</string>
+    <string name="scan_button_text">Scan</string>
+    <string name="data_file_path">Arquivo de dados: %1$s</string>
+    <string name="position_is_required">Por favor, digite uma posição primeiro</string>
+    <string name="enable_wifi_prompt">Por favor, habilite o Wi-Fi para iniciar o scan.</string>
+    <string name="scan_failed_to_start">Falha ao iniciar o scan Wi-Fi. Tente novamente em alguns instantes.</string>
+    <string name="scan_started">Escaneando para a posição: %1$s…</string>
+    <string name="scan_failed">Scan falhou.</string>
+    <string name="scan_results_display">SSID: %1$s\nBSSID: %2$s\nRSSI: %3$d dBm</string>
+    <string name="saved_readings_success">%1$d leituras salvas no arquivo com sucesso.</string>
+    <string name="save_to_file_error">Erro ao salvar no arquivo: %1$s</string>
+    <string name="location_permission_required">A permissão de localização é necessária para o scan Wi-Fi.</string>
+</resources>
